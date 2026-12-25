@@ -1,0 +1,10 @@
+# Bit0 Input Example
+
+# Ask user to enter a character
+00001111
+
+# Print the entered character
+00000010
+
+# End program
+00000000
