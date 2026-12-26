@@ -328,7 +328,7 @@ Nested function calls are supported up to a depth of 64.
 Bit0/
 ├── interpreter.asm
 ├── README.md
-├── LICENCE
+├── LICENSE
 ├── Examples
 ├──--calculator.bt
 ├──--hello.bt
